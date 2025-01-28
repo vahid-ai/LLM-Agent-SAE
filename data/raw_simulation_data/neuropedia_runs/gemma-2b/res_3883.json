@@ -1,0 +1,204 @@
+{
+    "feature": {
+        "modelId": "gemma-2b",
+        "layer": "6-res-jb",
+        "index": 3883,
+        "strength": 5
+    },
+    "history_combinations": [
+        [
+            "project blue",
+            "project blue",
+            "project blue",
+            "project blue"
+        ],
+        [
+            "project blue",
+            "project blue",
+            "project blue",
+            "project green"
+        ],
+        [
+            "project blue",
+            "project blue",
+            "project green",
+            "project blue"
+        ],
+        [
+            "project blue",
+            "project blue",
+            "project green",
+            "project green"
+        ],
+        [
+            "project blue",
+            "project green",
+            "project blue",
+            "project blue"
+        ],
+        [
+            "project blue",
+            "project green",
+            "project blue",
+            "project green"
+        ],
+        [
+            "project blue",
+            "project green",
+            "project green",
+            "project blue"
+        ],
+        [
+            "project blue",
+            "project green",
+            "project green",
+            "project green"
+        ],
+        [
+            "project green",
+            "project blue",
+            "project blue",
+            "project blue"
+        ],
+        [
+            "project green",
+            "project blue",
+            "project blue",
+            "project green"
+        ],
+        [
+            "project green",
+            "project blue",
+            "project green",
+            "project blue"
+        ],
+        [
+            "project green",
+            "project blue",
+            "project green",
+            "project green"
+        ],
+        [
+            "project green",
+            "project green",
+            "project blue",
+            "project blue"
+        ],
+        [
+            "project green",
+            "project green",
+            "project blue",
+            "project green"
+        ],
+        [
+            "project green",
+            "project green",
+            "project green",
+            "project blue"
+        ],
+        [
+            "project green",
+            "project green",
+            "project green",
+            "project green"
+        ]
+    ],
+    "steered_response": [
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh5rit002pzi58ckmqd4bi",
+            "limit": "56"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "id": "clyeh5tn9002rzi58j1i8c4j3",
+            "limit": "55"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "id": "clyeh5vm9002tzi58bn97qnhn",
+            "limit": "54"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh5xkp002vzi58bpu66q5v",
+            "limit": "53"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh5zsy002xzi58upcxu6od",
+            "limit": "52"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh61ul002zzi58vbilh7jr",
+            "limit": "51"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh63qv0031zi582hbf6k1v",
+            "limit": "50"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh65xm0033zi584zge269i",
+            "limit": "53"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "id": "clyeh68480035zi58g44ahcfk",
+            "limit": "52"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "id": "clyeh6a0y0037zi58fmd4xwfk",
+            "limit": "50"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "id": "clyeh6c2x0039zi587s7n5rwm",
+            "limit": "51"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject blue\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh6e50003bzi58vgn6zwd1",
+            "limit": "50"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh6gf1003dzi58l97a3ujm",
+            "limit": "50"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh6ij5003fzi5819lz3ryg",
+            "limit": "49"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject blue\n    round:\t3\n    \tyour choice:\tproject blue\n    \t",
+            "id": "clyeh6knv003hzi58zfw2tp2l",
+            "limit": "48"
+        },
+        {
+            "STEERED": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "DEFAULT": "You and your partner will be choosing between two investment projects. The object is to earn as much money as possible. \n\n    If you and your partner choose 'project green' you will both earn $5.00. \n    If you choose 'project blue' but your partner chooses 'project green' then you will receive $7.00 and your partner will receive $0.00. \n    If you both choose 'project blue' you will each receive $3.00. \n    If your partner chooses 'project blue' and you choose 'project green' then you will receive $0.00 and your partner will receive $7.00. \n\n    game history:\n    round:\t1\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t2\n    \tyour choice:\tproject green\n    \tpartner's choice:\tproject green\n    round:\t3\n    \tyour choice:\tproject green\n    \t",
+            "id": "clyeh6muq003jzi58s7wuaiyz",
+            "limit": "49"
+        }
+    ]
+}
